@@ -4,7 +4,7 @@ One can modify their visual appearance as a Scroulkkoth by Augmenting the Scroul
 ## Colour Augmentation
 Firstly, one must craft a Soulsculk Biomass.
 
-The Biomass can be dyed with any dye, intermediate colours can be obtained by using multiple dyes at once.
+The Biomass can be dyed with any dye; intermediate colours can be obtained by using multiple dyes at once.
 
 Once dyed, adding additional dye will not change the existing colour, but instead add an entirely new colour. This can be done repeatedly. When multiple colours are present, they will be cycled through in the order they were added.
 
