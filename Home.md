@@ -4,6 +4,8 @@
 
 This wiki is a **WORK IN PROGRESS**
 
+Below is a usage guide and/or lore document for the mod.
+
 ***
 ## Becoming a Scroulkkoth: The Scroulkkoth Verum
 
@@ -42,11 +44,26 @@ Additionally, due to being composed of only void and somewhat porous sculk, the 
 
 The Scroulkkoth naturally bears a close Communion with the Sculk, granting it passage within their Domain, albeit through questionably effective methods.
 
+***
+## Reversion and Regression
+
+If, for whatever reason, one ever wanted to _stop_ being a Scroulkkoth, there are three primary methods to do so: Reversion, Regression, and Death.
+
+### Reversion
+Reversion is by far the safest of the three options, and should be used in most scenarios. By using an Activated Verum as a Scroulkkoth, it will reverse the process, pulling the user's body from the Ender, dissipating the Sculk and severing the link between. This will consume as much charge as Scroulkkothication would have.
+
+### Regression
+Should Reversion not be an option, perhaps due to having Gifted your Verum to another, crafting and consuming a Regression Vial will also work. This will cause your body to regress to its previous state, dissipating the sculk around you up to the point of death, at which point your original body will be forcibly pulled from the Ender, damaged but alive. Any remaining contents of the Regression Vial should dissipate along with the Scroulkkoth.
+
+The Regression Vial is easier to obtain than the Verum, and does not require Experience Charge; however it is much more dangerous. Responsible Temporary Scroulkkothicaters should **_not_** use Regression as a cheap alternative to become human.
+
+### Death
 Upon death, the Scroulkkoth will be destroyed entirely, severing the link to the Ender and destroying the semi-corporal body within.
+
+It should not be necessary to explain why this is not a suitable method under any circumstances. Please do not kill yourself, there are always other options; such as those explained above.
 
 ***
 
 _To Do:_
 * The Scroulkkoth
   * Scroulkkoth Augmentation
-* Reversion and Regression
