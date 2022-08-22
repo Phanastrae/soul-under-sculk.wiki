@@ -1,6 +1,6 @@
 # **Soul Under Sculk (SUS)**
 
-Soul Under Sculk is a mod for Minecraft that allows the player to transform into a Scroulkkoth, a Grotesque Eldrith Abomination forged of Sculk and Ender.
+Soul Under Sculk is a mod for Minecraft that allows the player to transform into a Scroulkkoth, a Grotesque Eldritch Abomination forged of Sculk and Ender.
 
 This wiki is a **WORK IN PROGRESS**
 
