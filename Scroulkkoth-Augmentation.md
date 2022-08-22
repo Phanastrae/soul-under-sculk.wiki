@@ -33,6 +33,6 @@ When using the Verum to Scroulkkothicate, your Scroulkkoth will now have the cor
 ## Changing Ear/Horn/??? Type
 By crafting the Verum with specific items, the Scroulkkoth will change the style of its ears/horns/whatevenaretheses.
 
-Some items include: Stone, Deepslate, Wool, Moss, Lapis Block, White Bed
+Some items include: Stone, Deepslate, Wool, Moss, Lapis Block, White Bed.
 
 Using a Glass Bottle will hide them entirely.
