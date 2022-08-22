@@ -13,7 +13,7 @@ Upon first crafting the Verum it will be **Inactive**, and must be charged with 
 The safest way to charge the Verum is to simply hold it whilst collecting XP, similar to the Mending enchantment. However, the Verum's Echo Shards also allow it to **Siphon** Experience from living players, including the user.
 
 Holding Right Click on an Inactive Verum will allow you to attack yourself with it, Siphoning the Experience within your own body into the Verum.
-Stabbing yourself to Siphon away own your Life's Experience is, unsurprisingly, rather painful.
+Unsurprisingly, stabbing yourself to Siphon away own your Life's Experience is rather painful.
 
 The Verum can also Siphon experience from _other_ players via attack, but due to the comparative lack of precision this will be significantly less effective.
 
