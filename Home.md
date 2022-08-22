@@ -15,7 +15,7 @@ The safest way to charge the Verum is to simply hold it whilst collecting XP, si
 Holding Right Click on an Inactive Verum will allow you to attack yourself with it, Siphoning the Experience within your own body into the Verum.
 Unsurprisingly, stabbing yourself to Siphon away own your Life's Experience is rather painful.
 
-The Verum can also Siphon experience from _other_ players via attack, but due to the comparative lack of precision this will be significantly less effective.
+The Verum can also Siphon experience from _other_ players via attack, but this will be less effective due to a lack of precision.
 
 Upon collecting sufficient Experience the Verum will Activate, opening its Eye and its Maw. The Verum can still collect Experience and Siphon from other players, but trying to use it on yourself now allows for its **True Purpose**. You are now ready to **Scroulkkothicate**.
 
