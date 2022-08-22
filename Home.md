@@ -57,6 +57,8 @@ Should Reversion not be an option, perhaps due to having Gifted your Verum to an
 
 The Regression Vial is easier to obtain than the Verum, and does not require Experience Charge; however it is much more dangerous. Responsible Temporary Scroulkkothicaters should **_not_** use Regression as a cheap alternative to become human.
 
+**Under absolutely no circumstance should one use a Regression Vial without being transformed. This is almost always fatal.**
+
 ### Death
 Upon death, the Scroulkkoth will be destroyed entirely, severing the link to the Ender and destroying the semi-corporal body within.
 
