@@ -31,7 +31,20 @@ At this point, the User has become a Scroulkkoth.
 From the user's perspective, however, it will basically appear as if they just instantaneously shapeshifted.
 
 ***
+## The Scroulkkoth
 
+The Scroulkkoth is smaller than the typical player, has only one "eye", lacks visible arms or hands, and wears a backpack.
+Due to bearing a Suspiciously close resemblance to another known alien species, some have referred to them colloquially as "Sculkmates".
+
+Upon Scroulkkothication, the Scroulkkoth will rapidly regenerate its health, due to the fact it has literally just had its entire body regenerated.
+
+Additionally, due to being composed of only void and somewhat porous sculk, the Scroulkkoth is rather bouncy, allowing it to jump high and surive long falls.
+
+The Scroulkkoth naturally bears a close Communion with the Sculk, granting it passage within their Domain, albeit through questionably effective methods.
+
+Upon death, the Scroulkkoth will be destroyed entirely, severing the link to the Ender and destroying the semi-corporal body within.
+
+***
 
 _To Do:_
 * The Scroulkkoth
