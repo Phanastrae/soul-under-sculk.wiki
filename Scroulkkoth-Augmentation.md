@@ -12,7 +12,7 @@ Adding Redstone or Glowstone dust will change how long the most recent colour ad
 
 By default, the Biomass will smoothly cycle through colours. By adding gravel this can be changed to instantly change colours. Adding glass will reverse this to smooth cycling
 
-Adding a gold nugget will cause the Biomass, when applied, to cycle colours faster if the player is moving. Adding an iron nugget will undo this.
+Adding a gold nugget will cause the Biomass, after application, to cycle colours faster if the player is moving. Adding an iron nugget will undo this.
 
 The colour cycling can be previewed by looking at either the Biomass' Tooltip, or the Soul Flames on its sprite.
 
