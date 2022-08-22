@@ -34,7 +34,7 @@ From the user's perspective, however, it will basically appear as if they just i
 ## The Scroulkkoth
 
 The Scroulkkoth is smaller than the typical player, has only one "eye", lacks visible arms or hands, and wears a backpack.
-Due to bearing a Suspiciously close resemblance to a certain known alien species, some have referred to them colloquially as "Sculkmates".
+Due to bearing a Suspiciously close resemblance to a certain alien species, some have referred to them colloquially as "Sculkmates".
 
 Upon Scroulkkothication, the Scroulkkoth will rapidly regenerate its health, due to the fact it has literally just had its entire body regenerated.
 
