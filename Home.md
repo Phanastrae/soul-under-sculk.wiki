@@ -17,7 +17,7 @@ Stabbing yourself to Siphon away own your Life's Experience is, unsurprisingly, 
 
 The Verum can also Siphon experience from _other_ players via attack, but due to the comparative lack of precision this will be significantly less effective.
 
-Upon collecting enough Experience the Verum will Activate, opening its Eye and its Mouth. The Verum can still collect Experience and Siphon from other players, but trying to use it on yourself now allows for its **True Purpose**. You are now ready to **Scroulkkothicate**.
+Upon collecting sufficient Experience the Verum will Activate, opening its Eye and its Maw. The Verum can still collect Experience and Siphon from other players, but trying to use it on yourself now allows for its **True Purpose**. You are now ready to **Scroulkkothicate**.
 
 ***
 ## Scroulkkothication
