@@ -24,7 +24,7 @@ Upon collecting sufficient Experience the Verum will Activate, opening its Eye a
 
 A Charged Verum will turn its Face towards the player, ready to release the copius Sculk Charge built up within its Catalyst. Upon use, the Verum will inject said charge into and around the player, triggering **Scroulkkothication**.
 
-The user's original body will rapidly be subsumed by void, dissipating and sealing it away in the Ender. Simultaneously, the Verum will heal the gaps with the copius Sculk Charge built up within, rapidly regenerating a new sculky body in its place. Excess void will then crystallise on the Sculk-body's back, whilst the rest will collect around the interior of the skull. Now acting as a gateway between the Sculk and the Ender, the void keeps the Player's Soul somewhere Inbetween the two bodies, granting control over this new form whilst protecting from the Sculk's natural tendency to Supress the Soul.
+The user's original body will rapidly be subsumed by void, dissipating and sealing it away in the Ender. Simultaneously, the Verum will heal the gaps with the copius Sculk Charge built up within, rapidly regenerating a new sculky body in its place. Amy excess void will crystallise on the Sculk-body's back, whilst the rest will collect around the interior of the skull. Now acting as a gateway between the Sculk and the Ender, the void keeps the Player's Soul somewhere Inbetween the two bodies, granting control over this new form whilst protecting from the Sculk's natural tendency to Supress the Soul.
 
 At this point, the User has become a Scroulkkoth.
 
