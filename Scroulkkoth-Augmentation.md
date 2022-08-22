@@ -27,6 +27,7 @@ The Section and associated Item are listed below.
 * Backpack Obsidian : Obsidian
 * Backpack Glowstone : Glowstone
 * Backpack Cracks : Crying Obsidian
+* Add Particles : Gunpowder
 
 When using the Verum to Scroulkkothicate, your Scroulkkoth will now have the corresponding body part coloured with the applied colour or colour cycle.
 
