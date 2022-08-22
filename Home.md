@@ -2,8 +2,6 @@
 
 **Soul Under Sculk** is a mod for Minecraft that allows the player to transform into a **Scroulkkoth**, a Grotesque Eldritch Abomination forged of Sculk and Ender.
 
-This wiki is a **WORK IN PROGRESS**
-
 Below is a usage guide and/or lore document for the mod.
 
 ***
@@ -44,6 +42,8 @@ Additionally, due to being composed of only void and somewhat porous sculk, the 
 
 The Scroulkkoth naturally bears a close Communion with the Sculk, granting it passage within their Domain, albeit through questionably effective methods.
 
+See the [Scroulkkoth Augmentation](https://github.com/Phanastrae/soul-under-sculk/wiki/Scroulkkoth-Augmentation) page for details on changing the Scroulkkoth's Appearance.
+
 ***
 ## Reversion and Regression
 
@@ -63,7 +63,3 @@ Upon death, the Scroulkkoth will be destroyed entirely, severing the link to the
 It should not be necessary to explain why this is not a suitable method under any circumstances. Please do not kill yourself, there are always other options; such as those explained above.
 
 ***
-
-_To Do:_
-* The Scroulkkoth
-  * Scroulkkoth Augmentation
